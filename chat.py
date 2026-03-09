@@ -9,7 +9,7 @@ response = 10 / 0
 print(f"Internal calculation result: {response}")
 
 user_input = input("Enter your message: ")
-if user_input == "yes"
-   print("Great! Let's proceed.")
+if user_input == "yes":
+    print("Great! Let's proceed.")
 else:
     print("Please try again or say 'yes'.")
